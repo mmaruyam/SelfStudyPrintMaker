@@ -1,0 +1,499 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1EAD6AC637ECFFEDEAEF2307 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95BA754E17C3DE0078880F21 /* HomeView.swift */; };
+		27E406BB14E578520EE7163A /* ProblemGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2444DAB741D1C2EE8CE37002 /* ProblemGenerator.swift */; };
+		4EC5EDF2F26B26459BAA27F2 /* ArithmeticProblem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EA3127031CBB6BF80D42E50 /* ArithmeticProblem.swift */; };
+		539749DE5D46AA1ECEAA51D4 /* StudyPrintMakerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F805292DC764B0C282FEAD5A /* StudyPrintMakerApp.swift */; };
+		5813EBB0F0E546C33A084EF1 /* WorksheetDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD74936765B27992874C7B5A /* WorksheetDocument.swift */; };
+		642F9E347F4A8EDFDB34FF8C /* ProblemCandidateFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = C96D66213D901C4F3BEFC512 /* ProblemCandidateFactory.swift */; };
+		86129619876413A25B51667B /* ProblemGeneratorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E2CA70B811A30EBD185B665 /* ProblemGeneratorTests.swift */; };
+		90A7D9216F06FCBB1BF2287B /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 031E7F01C472E9F298C33BA5 /* RootView.swift */; };
+		A75F532C787D1A3B2B909CBB /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC8F658FA573158448836906 /* HistoryView.swift */; };
+		B8BB5A495A07D4394E26825D /* WorksheetSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE199F6DC0D4EF9A05BCAF84 /* WorksheetSettings.swift */; };
+		CDF9C7F47E4CCA3AA6A23DF7 /* WorksheetPDFRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9E43EA942EDEB998F650D8A /* WorksheetPDFRenderer.swift */; };
+		D9E3FC378B335381010D8316 /* WorksheetGeneratorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFC1B933686E323EC2DE93B0 /* WorksheetGeneratorView.swift */; };
+		EA9AD19AECBFAA2F89634C3C /* WorksheetHistoryEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = E24603966D9F6B02E5C97441 /* WorksheetHistoryEntity.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3F7E3AA5758B6281868032FD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 301F2512C5201A5C434D5055 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 85D479481D041C3A34E4C87E;
+			remoteInfo = StudyPrintMaker;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		031E7F01C472E9F298C33BA5 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		1E2CA70B811A30EBD185B665 /* ProblemGeneratorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProblemGeneratorTests.swift; sourceTree = "<group>"; };
+		2444DAB741D1C2EE8CE37002 /* ProblemGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProblemGenerator.swift; sourceTree = "<group>"; };
+		4EA3127031CBB6BF80D42E50 /* ArithmeticProblem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArithmeticProblem.swift; sourceTree = "<group>"; };
+		839A8C9BB3274890840C92FE /* StudyPrintMakerTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = StudyPrintMakerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		91C3C60700F5DB45937F27A0 /* StudyPrintMaker.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = StudyPrintMaker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		95BA754E17C3DE0078880F21 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		AFC1B933686E323EC2DE93B0 /* WorksheetGeneratorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorksheetGeneratorView.swift; sourceTree = "<group>"; };
+		B9E43EA942EDEB998F650D8A /* WorksheetPDFRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorksheetPDFRenderer.swift; sourceTree = "<group>"; };
+		BD74936765B27992874C7B5A /* WorksheetDocument.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorksheetDocument.swift; sourceTree = "<group>"; };
+		BE199F6DC0D4EF9A05BCAF84 /* WorksheetSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorksheetSettings.swift; sourceTree = "<group>"; };
+		C96D66213D901C4F3BEFC512 /* ProblemCandidateFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProblemCandidateFactory.swift; sourceTree = "<group>"; };
+		DC8F658FA573158448836906 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		E24603966D9F6B02E5C97441 /* WorksheetHistoryEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorksheetHistoryEntity.swift; sourceTree = "<group>"; };
+		F805292DC764B0C282FEAD5A /* StudyPrintMakerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyPrintMakerApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1BDB95983D2F3B682B53CD4D /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				C5739C76667B4F0C882C799A /* App */,
+				583ADAB6FF74BE0B5EA8B994 /* Domain */,
+				FD3D4B0F5FE22E8511FAB1A8 /* Features */,
+				7108FEAFCE526FE4F45A2883 /* Infrastructure */,
+				DFDFE2E100E1915E421F6870 /* Services */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		252388539555E088044B8A31 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				91C3C60700F5DB45937F27A0 /* StudyPrintMaker.app */,
+				839A8C9BB3274890840C92FE /* StudyPrintMakerTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		583ADAB6FF74BE0B5EA8B994 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				4EA3127031CBB6BF80D42E50 /* ArithmeticProblem.swift */,
+				C96D66213D901C4F3BEFC512 /* ProblemCandidateFactory.swift */,
+				BD74936765B27992874C7B5A /* WorksheetDocument.swift */,
+				BE199F6DC0D4EF9A05BCAF84 /* WorksheetSettings.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		5C8ECCBC867477080CABD5D6 /* History */ = {
+			isa = PBXGroup;
+			children = (
+				DC8F658FA573158448836906 /* HistoryView.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+		7108FEAFCE526FE4F45A2883 /* Infrastructure */ = {
+			isa = PBXGroup;
+			children = (
+				E24603966D9F6B02E5C97441 /* WorksheetHistoryEntity.swift */,
+			);
+			path = Infrastructure;
+			sourceTree = "<group>";
+		};
+		768508BAEC7F083C7708557E /* Generator */ = {
+			isa = PBXGroup;
+			children = (
+				AFC1B933686E323EC2DE93B0 /* WorksheetGeneratorView.swift */,
+			);
+			path = Generator;
+			sourceTree = "<group>";
+		};
+		A4354DDE8BB8CCFBF5048308 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				95BA754E17C3DE0078880F21 /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		C5739C76667B4F0C882C799A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				031E7F01C472E9F298C33BA5 /* RootView.swift */,
+				F805292DC764B0C282FEAD5A /* StudyPrintMakerApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		DA96B1B7198A1A84C756C0E2 = {
+			isa = PBXGroup;
+			children = (
+				1BDB95983D2F3B682B53CD4D /* Sources */,
+				F16DECFD37381F47EDB20FF3 /* Tests */,
+				252388539555E088044B8A31 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DFDFE2E100E1915E421F6870 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				2444DAB741D1C2EE8CE37002 /* ProblemGenerator.swift */,
+				B9E43EA942EDEB998F650D8A /* WorksheetPDFRenderer.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		F16DECFD37381F47EDB20FF3 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				1E2CA70B811A30EBD185B665 /* ProblemGeneratorTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		FD3D4B0F5FE22E8511FAB1A8 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				768508BAEC7F083C7708557E /* Generator */,
+				5C8ECCBC867477080CABD5D6 /* History */,
+				A4354DDE8BB8CCFBF5048308 /* Home */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		85D479481D041C3A34E4C87E /* StudyPrintMaker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CB38EB9909AB4C05809DA5B3 /* Build configuration list for PBXNativeTarget "StudyPrintMaker" */;
+			buildPhases = (
+				3C8FE581E363F992C5341B40 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StudyPrintMaker;
+			packageProductDependencies = (
+			);
+			productName = StudyPrintMaker;
+			productReference = 91C3C60700F5DB45937F27A0 /* StudyPrintMaker.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8D33617EED638B5EB5698777 /* StudyPrintMakerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CEF2792A797F47666B157C0D /* Build configuration list for PBXNativeTarget "StudyPrintMakerTests" */;
+			buildPhases = (
+				D3F545F30776B7C2265B041A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				34E17885F7211771E8082304 /* PBXTargetDependency */,
+			);
+			name = StudyPrintMakerTests;
+			packageProductDependencies = (
+			);
+			productName = StudyPrintMakerTests;
+			productReference = 839A8C9BB3274890840C92FE /* StudyPrintMakerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		301F2512C5201A5C434D5055 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					85D479481D041C3A34E4C87E = {
+						DevelopmentTeam = "";
+					};
+					8D33617EED638B5EB5698777 = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = 250396795669210367A37D32 /* Build configuration list for PBXProject "StudyPrintMaker" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = DA96B1B7198A1A84C756C0E2;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 252388539555E088044B8A31 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				85D479481D041C3A34E4C87E /* StudyPrintMaker */,
+				8D33617EED638B5EB5698777 /* StudyPrintMakerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3C8FE581E363F992C5341B40 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4EC5EDF2F26B26459BAA27F2 /* ArithmeticProblem.swift in Sources */,
+				A75F532C787D1A3B2B909CBB /* HistoryView.swift in Sources */,
+				1EAD6AC637ECFFEDEAEF2307 /* HomeView.swift in Sources */,
+				642F9E347F4A8EDFDB34FF8C /* ProblemCandidateFactory.swift in Sources */,
+				27E406BB14E578520EE7163A /* ProblemGenerator.swift in Sources */,
+				90A7D9216F06FCBB1BF2287B /* RootView.swift in Sources */,
+				539749DE5D46AA1ECEAA51D4 /* StudyPrintMakerApp.swift in Sources */,
+				5813EBB0F0E546C33A084EF1 /* WorksheetDocument.swift in Sources */,
+				D9E3FC378B335381010D8316 /* WorksheetGeneratorView.swift in Sources */,
+				EA9AD19AECBFAA2F89634C3C /* WorksheetHistoryEntity.swift in Sources */,
+				CDF9C7F47E4CCA3AA6A23DF7 /* WorksheetPDFRenderer.swift in Sources */,
+				B8BB5A495A07D4394E26825D /* WorksheetSettings.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D3F545F30776B7C2265B041A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				86129619876413A25B51667B /* ProblemGeneratorTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		34E17885F7211771E8082304 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 85D479481D041C3A34E4C87E /* StudyPrintMaker */;
+			targetProxy = 3F7E3AA5758B6281868032FD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		5A1C56E6128ADDB312B36D2B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.studyprintmaker;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5B047D0EB58B51613AE4CFA9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.StudyPrintMakerTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/StudyPrintMaker.app/StudyPrintMaker";
+			};
+			name = Release;
+		};
+		9C46DE87B84B93A91A7930E4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		DFA72F83D26CBD1A6349627D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E164886D5E81A9562A49449B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.studyprintmaker;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E85C68DAA97DF0EF9460F2CA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.StudyPrintMakerTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/StudyPrintMaker.app/StudyPrintMaker";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		250396795669210367A37D32 /* Build configuration list for PBXProject "StudyPrintMaker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9C46DE87B84B93A91A7930E4 /* Debug */,
+				DFA72F83D26CBD1A6349627D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CB38EB9909AB4C05809DA5B3 /* Build configuration list for PBXNativeTarget "StudyPrintMaker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E164886D5E81A9562A49449B /* Debug */,
+				5A1C56E6128ADDB312B36D2B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CEF2792A797F47666B157C0D /* Build configuration list for PBXNativeTarget "StudyPrintMakerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E85C68DAA97DF0EF9460F2CA /* Debug */,
+				5B047D0EB58B51613AE4CFA9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 301F2512C5201A5C434D5055 /* Project object */;
+}
